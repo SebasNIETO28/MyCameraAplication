@@ -1,6 +1,7 @@
 📱 Descripción del Proyecto
 Esta es una aplicación móvil para Android que permite capturar fotografías, comprimirlas automáticamente y gestionarlas en una galería organizada. Desarrollada completamente en Kotlin utilizando Jetpack Compose para la interfaz de usuario y CameraX para el manejo de la cámara.
 
+
 La aplicación cumple con todos los requisitos técnicos del proyecto evaluativo: integración con hardware, gestión de permisos, persistencia de datos, navegación fluida y una interfaz responsive siguiendo las pautas de Material Design 3.
 
 🚀 Instrucciones de Instalación y Configuración
